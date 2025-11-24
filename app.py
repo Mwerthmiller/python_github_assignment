@@ -10,3 +10,11 @@ weekly_hours = hours * 7
 #Display Output
 
 print(f"You are on track to workout for {weekly_hours} hours this week.")
+
+#Error Message
+
+try:
+    hours = float(hours)
+except ValueError:
+    print("Please enter a valid number.")
+    exit()
