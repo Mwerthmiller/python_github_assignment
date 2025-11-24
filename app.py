@@ -6,3 +6,7 @@ hours = input("How many hours did you workout today?")
 
 hours=float(hours)
 weekly_hours = hours * 7
+
+#Display Output
+
+print(f"You are on track to workout for {weekly_hours} hours this week.")
